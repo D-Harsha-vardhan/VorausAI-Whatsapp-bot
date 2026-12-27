@@ -4,6 +4,8 @@ Voraus AI is an intelligent WhatsApp bot designed to assist students with German
 
 Powered by **Llama 3.2 11B Vision**, this bot can answer complex questions, read and extract information from documents/images (OCR), and seamlessly store interactions in **Supabase**.
 
+
+> **Student support through WhatsApp:** Get admissions and visa guidance, with image-aware document help and conversation history stored in Supabase.
 ---
 
 ## 🏗️ Architecture & Flowchart
